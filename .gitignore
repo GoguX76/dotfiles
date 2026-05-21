@@ -1,0 +1,4 @@
+*.qslog
+.qmlls.ini
+.vscode/
+.idea/
